@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My PC Is Now Smarter Than Me - Bara's Bar</title>
+    <link rel="icon" type="image/png" href="../assets/favicon.png">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body style="font-family: 'Times New Roman', Times, serif; margin: 0; padding: 20px; text-align: center;">
+
+    <!-- Navigation -->
+    <nav style="margin-top: 50px; margin-bottom: 40px;">
+        <a href="../index.html" style="margin: 0 15px; text-decoration: none; color: blue;">Home</a>
+        <a href="../about.html" style="margin: 0 15px; text-decoration: none; color: blue;">About</a>
+        <a href="../gear.html" style="margin: 0 15px; text-decoration: none; color: blue;">Gear</a>
+        <a href="../hobbies.html" style="margin: 0 15px; text-decoration: none; color: blue;">Hobbies</a>
+        <a href="../blog.html" style="margin: 0 15px; text-decoration: none; color: blue;">Blog</a>
+        <a href="../contact.html" style="margin: 0 15px; text-decoration: none; color: blue;">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main style="max-width: 600px; margin: 0 auto; text-align: left;">
+        <div id="content"></div>
+    </main>
+
+    <script>
+        const markdown = `
+# My PC Is Now Smarter Than Me
+*Posted: October 6th, 2025*
+
+I recently built a new computer, something I'd been itching to do for a long time. Like most enthusiasts, I started with a modest gaming rig… but over time, I began craving more workstation-grade horsepower. After saving for a long time, I finally put together my "dream build": a Ryzen 9 7900X, an RTX 5070 Ti, and a handful of other pricey but delightful treats, such as 32GB of DDR5 RAM, which was, if I might add, awesome.
+
+I've never had this much computing power before. It's opened a ton of new doors for me... the biggest change from it? Large language models. I went from barely running Docker containers or VMs to gaming in 1440p while compiling projects in the background.
+
+Now, I'm still on the fence about whether LLMs have been a net positive or negative for everyday life. I'm not alone in thinking that major tech companies are getting way too powerful  - hurting creative professions or, somehow, even managing to poison water and spike my electric bill. But the nerd in me can't help being fascinated. If you'd told me ten years ago that I'd be chatting with a robot about anything and getting back coherent answers, I would've lost my mind. There's something deeply satisfying about discussing ridiculous hypotheticals like Lord of the Rings characters duking it out on Mustafar, or debating whether milk-based hot chocolate really beats water.
+
+Running local LLMs wasn't even an option with my old PC  - I simply didn't have the VRAM. Now? I can actually get these things going.
+
+As someone who's always been privacy-minded, the idea of a local "second brain" hooked me right away. Privacy, which should be by design, means peace of mind. It means that you have the freedom to seek information, without worrying about who's watching over your shoulder. I found open-source tools like Ollama, llama.cpp, and Open WebUI. My frontend of choice is Jan AI.
+
+That discovery got me exploring quantization, parameter sizes, and context windows. I've followed LLMs since ChatGPT launched in 2022, but I'd never explored the DIY side. I've been trying models like Mistral, Qwen, Llama, and GPT-OSS. Mistral can be stubborn when it comes to formatting, but Qwen has impressed me. I haven't tried fine-tuning my own models yet.
+
+The culture around all this is... something. You'll see people bragging like, "My abliterated-megafart-qwen-deepseek combo scores a 78.4% percentile on the gigashit scale!" The nomenclature desperately needs work, guys.
+
+Once you realize different models excel at different things, and that nothing is exempt from hallucinations or gaps in training, it's hard not to start hoarding. I've already amassed a little over 300GB of models, and I'm actively culling despite having 5TB of storage split across drives. I find that since everyone's use case differs, there's no real one-size-fits-all. For me? I'm looking for the best balance of capability and size. I'm not trying to squeeze every ounce of my system, and want to work with it. Not for it.
+
+Running these models locally is sometimes as simple as double-clicking a button. Sometimes you do need to juggle VRAM limits, quantization formats like Q4_K_M or Q8_0, and optimize thread counts to squeeze out every bit of speed without choking your system. Lately, I've also been experimenting with scale. My new PC can handle fairly large, high-quality models without much trouble, so I've been testing what I can run on my MacBook Air, which only has 8GB of RAM.
+
+It's challenging, painfully slow at times, but oddly satisfying to see just how small you can go while keeping the responses surprisingly coherent. It's the kind of tinkering that scratches the same itch as overclocking used to. I'm still limited by my 16GB of VRAM on my main machine, though  - enough to natively run 14B–20B parameter models with minimal offloading, but the 70B–120B heavyweights? It's like watching paint dry.
+
+I'm not thrilled about the growing sprawl of data centers or the resources they consume. That's another reason I like running models locally. The technology is fun to tinker with, but I hope its environmental costs get more attention.
+
+I've had a blast firing up my favorite Qwen 3 8B model and tossing it random nonsense like, "How is 'either' actually pronounced?" or "Why isn't Wednesday spelled 'Wensday'?"
+
+It's nerdy and pointless, but I'm having fun.
+
+*#privacy #technology*
+        `;
+
+        document.getElementById('content').innerHTML = marked.parse(markdown);
+    </script>
+
+</body>
+</html>
