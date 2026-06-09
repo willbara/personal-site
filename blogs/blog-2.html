@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Point and Scan - Bara's Bar</title>
+    <link rel="icon" type="image/png" href="../assets/favicon.png">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body style="font-family: 'Times New Roman', Times, serif; margin: 0; padding: 20px; text-align: center;">
+
+    <!-- Navigation -->
+    <nav style="margin-top: 50px; margin-bottom: 40px;">
+        <a href="../index.html" style="margin: 0 15px; text-decoration: none; color: blue;">Home</a>
+        <a href="../about.html" style="margin: 0 15px; text-decoration: none; color: blue;">About</a>
+        <a href="../gear.html" style="margin: 0 15px; text-decoration: none; color: blue;">Gear</a>
+        <a href="../hobbies.html" style="margin: 0 15px; text-decoration: none; color: blue;">Hobbies</a>
+        <a href="../blog.html" style="margin: 0 15px; text-decoration: none; color: blue;">Blog</a>
+        <a href="../contact.html" style="margin: 0 15px; text-decoration: none; color: blue;">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main style="max-width: 600px; margin: 0 auto; text-align: left;">
+        <div id="content"></div>
+    </main>
+
+    <script>
+        const markdown = `
+# Point and Scan
+*Posted: June 6th, 2026*
+
+Not too long ago, I made the jump from Windows to Linux. A full migration  - wiping the drive, setting up a fresh environment, and then spending the better part of an afternoon logging back into everything I'd accumulated over the years. Streaming services. Password managers. Dev tools. Cloud storage. The usual suspects that remind you just how deeply embedded into the internet you really are.
+
+It was during this tedious login marathon that I noticed something. Some apps and services would greet me with the option to scan a QR code from my phone to log in. One scan, and I was in. No typing, no copy-pasting tokens, no fumbling with a tiny keyboard. Just point it, scan it, and done. Other services didn't offer it at all, opting instead for the classic username and password combo that I've typed so many times it's basically muscle memory at this point.
+
+That little discrepancy stuck with me.
+
+<h3 style="text-align: center;">Why does this little square make me so happy?</h3>
+
+QR codes have been around since 1994. Denso Wave, a Toyota subsidiary, created them for tracking automotive parts. Thirty-something years later, they're on restaurant tables, bathroom walls, business cards, coffee cups, and apparently, my heart.
+
+QR codes make it easy to move information from a screen to your phone. You point your camera at the code and open what it contains  - no pairing required.
+
+When I see an app offer a QR code login, I feel entirely indebted to the dev that made that choice.
+
+<h3 style="text-align: center;">They're doing more than you think</h3>
+
+Here's what I love most about QR codes: the range. The sheer, absurd amount of things you can use them for. Effectively too!
+
+You've got the obvious ones. Scan to open a link. Scan to connect to Wi-Fi without typing a password that involves three capital letters, a symbol, and someone's cat's name. Scan to pay. Scan to see the menu.
+
+But then you get into the good stuff. TOTP secrets for two-factor authentication. Provisioning codes that configure an entire app in one scan. Crypto wallet addresses. Encrypted messages. SSH public keys. Passkeys being transferred between devices. Configuration data for IoT devices. Shared contact cards. Event tickets. Wi-Fi credentials on a guest network printed on an actual physical card. App deep links that bypass the browser entirely.
+
+It's a lot of payload for a little square. There's something funny and kind of wonderful about the fact that a format created for tracking automotive parts is now used in modern authentication.
+
+<h3 style="text-align: center;">Okay, but what's the catch?</h3>
+
+There are downsides, though.
+
+QR code phishing, sometimes called "quishing," is a real risk. The attack is pretty simple  - you swap out a legitimate QR code with one that points to a fake login page, or one that silently triggers a download. Because humans have been trained to just... scan stuff without thinking too hard about it, the attack vector works shockingly well. You can't hover over a QR code the way you can a suspicious link. Your eye can't read it. You're trusting the context around it more than the code itself.
+
+There's also the dependency on having a second device. QR code logins specifically assume you have a phone in hand, unlocked, and running the right app. For people without a phone, or without a reliable second screen, that experience immediately breaks down.
+
+It is a little ironic that, as a privacy-minded person, I still have to trust the app and the service behind a QR login. I like the convenience, but I still check where a code is sending me.
+
+<h3 style="text-align: center;">So where's the adoption?</h3>
+
+Back to my Linux migration. The services that offered QR code login felt more polished because they actually considered making the login process frictionless.
+
+I'd like to see more services offer it. The codes themselves are easy to generate, though the login flow behind them takes a wee bit more work.
+
+Which, again, is fine. But come on.
+
+<h3 style="text-align: center;">Point, scan, done</h3>
+
+I'm not here to tell you QR codes will solve the world's problems. They won't. But there's a category of small, clever, interoperable technologies that just quietly make life a bit smoother  - and QR codes sit near the top of that list. They've been around long enough to be boring and are still useful enough to be genuinely exciting when implemented well.
+
+Every time I see a new app or service reach for the QR code  - whether it's for login, for 2FA setup, for sharing a config, for literally anything  - I feel something close to appreciation. It's a small vote for frictionless design. For thinking about the person on the other side of the screen.
+
+Developers: more of this, please. Put QR codes on things. Unnecessary ones, even. I'll take it.
+
+#technology #privacy #showerthought
+        `;
+
+        document.getElementById('content').innerHTML = marked.parse(markdown);
+    </script>
+
+</body>
+</html>
